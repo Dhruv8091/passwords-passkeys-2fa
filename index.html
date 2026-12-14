@@ -248,12 +248,18 @@ h1{font-size:56px;font-weight:800;line-height:1.1;letter-spacing:-.02em;margin-t
 .cta p{font-size:24px;opacity:.92}
 
 /* ---------- 8. Q&A ---------- */
-.qa{flex:1;display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:44px;align-items:start}
+.qa{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:40px;align-items:stretch}
 .qcard{border-radius:30px;padding:34px 32px;background:rgba(255,255,255,.07);border:1.5px solid rgba(255,255,255,.14)}
 .qbadge{display:inline-block;font-size:18px;font-weight:800;padding:7px 15px;border-radius:12px;background:var(--c);color:#fff}
 .qcard h3{font-size:29px;line-height:1.25;margin:18px 0 14px}
 .qcard p{font-size:23px;line-height:1.45;color:#D9D5F7}
-.ask{display:flex;align-items:center;gap:26px}
+.ask{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:40px}
+.ask p{margin-top:8px}
+.qrcard{display:flex;align-items:center;gap:22px;padding:16px 26px 16px 16px;border-radius:26px;background:#fff;color:var(--ink);box-shadow:0 20px 50px rgba(0,0,0,.35)}
+.qr{width:176px;height:176px;padding:8px;border-radius:14px;background:#fff}
+.qr svg{width:100%;height:100%;display:block}
+.qrlbl b{display:block;font-size:24px;line-height:1.2;max-width:190px}
+.qrlbl span{display:block;font-size:18px;color:var(--muted);margin-top:8px;max-width:190px}
 .ask .big2{font-size:44px;font-weight:800}
 .ask p{font-size:23px;color:#D9D5F7;line-height:1.4}
 
@@ -506,13 +512,19 @@ body.on-dark #next{background:#FFC24B;color:#15103D;box-shadow:0 10px 24px rgba(
   <div class="kicker">Q&amp;A</div>
   <h1>Your questions on passwords, passkeys and 2FA</h1>
   <div class="qa">
-    <div class="qcard f" data-step="1" style="--c:var(--amber)"><span class="qbadge">Q1</span><h3>Is SMS 2FA still worth it?</h3><p>Yes. It’s better than nothing, but an authenticator app or a passkey is stronger.</p></div>
-    <div class="qcard f" data-step="2" style="--c:var(--coral)"><span class="qbadge">Q2</span><h3>What is a passkey?</h3><p>A sign-in tied to your device, unlocked with your fingerprint, face or PIN, so there’s no password to steal.</p></div>
-    <div class="qcard f" data-step="3" style="--c:#8E7BF5"><span class="qbadge">Q3</span><h3>What if I forget all these passwords?</h3><p>Use a password manager. It remembers every password for you.</p></div>
+    <div class="qcard" style="--c:var(--amber)"><span class="qbadge">Q1</span><h3>Is SMS 2FA still worth it?</h3><p class="f" data-step="1">Yes. It’s better than nothing, but an authenticator app or a passkey is stronger.</p></div>
+    <div class="qcard" style="--c:var(--coral)"><span class="qbadge">Q2</span><h3>What is a passkey?</h3><p class="f" data-step="2">A sign-in tied to your device, unlocked with your fingerprint, face or PIN, so there’s no password to steal.</p></div>
+    <div class="qcard" style="--c:#8E7BF5"><span class="qbadge">Q3</span><h3>What if I forget all these passwords?</h3><p class="f" data-step="3">Use a password manager. It remembers every password for you.</p></div>
   </div>
   <div class="ask f" data-step="4">
-    <span class="big2 grad">Ask us anything.</span>
-    <p>Take a QR card for a simple tip sheet.<br>No personal data is collected.</p>
+    <div>
+      <span class="big2 grad">Ask us anything.</span>
+      <p>Take a QR card for a simple tip sheet.<br>No personal data is collected.</p>
+    </div>
+    <div class="qrcard">
+      <div class="qr"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 33 33" shape-rendering="crispEdges"><path fill="#FFFFFF" d="M0 0h33v33H0z"/><path stroke="#15103D" d="M0 0.5h7m2 0h3m1 0h1m2 0h5m1 0h3m1 0h7M0 1.5h1m5 0h1m3 0h6m2 0h1m2 0h1m2 0h1m1 0h1m5 0h1M0 2.5h1m1 0h3m1 0h1m1 0h1m1 0h1m1 0h2m1 0h1m4 0h4m2 0h1m1 0h3m1 0h1M0 3.5h1m1 0h3m1 0h1m1 0h3m1 0h1m1 0h2m1 0h1m4 0h1m3 0h1m1 0h3m1 0h1M0 4.5h1m1 0h3m1 0h1m1 0h2m2 0h1m2 0h1m1 0h1m1 0h2m1 0h2m2 0h1m1 0h3m1 0h1M0 5.5h1m5 0h1m1 0h2m1 0h2m2 0h1m2 0h1m2 0h1m4 0h1m5 0h1M0 6.5h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7M8 7.5h3m1 0h1m1 0h3m1 0h1m1 0h2M0 8.5h1m1 0h5m6 0h2m1 0h2m2 0h1m5 0h5M0 9.5h1m1 0h1m2 0h1m6 0h1m1 0h1m1 0h1m2 0h5m2 0h2m1 0h2m1 0h1M1 10.5h2m1 0h1m1 0h1m8 0h2m1 0h1m1 0h1m7 0h1m1 0h2M0 11.5h1m6 0h3m2 0h1m1 0h1m1 0h1m1 0h1m2 0h2m5 0h5M2 12.5h1m1 0h4m2 0h3m4 0h1m1 0h2m3 0h2m2 0h2m1 0h1M0 13.5h1m1 0h4m1 0h3m4 0h1m1 0h1m2 0h3m1 0h1m2 0h1m2 0h1m1 0h2M0 14.5h3m2 0h3m3 0h2m2 0h2m3 0h2m3 0h2m2 0h1m1 0h1M7 15.5h1m1 0h1m3 0h4m2 0h3m1 0h4m1 0h3M1 16.5h2m1 0h3m1 0h1m2 0h1m2 0h1m2 0h1m1 0h1m3 0h1m1 0h1m1 0h3m2 0h1M0 17.5h1m1 0h2m3 0h1m5 0h1m4 0h3m1 0h2m2 0h2m1 0h4M0 18.5h4m2 0h4m2 0h1m2 0h4m1 0h3m1 0h1m2 0h2m1 0h2M0 19.5h1m4 0h1m1 0h2m2 0h3m2 0h1m2 0h7m1 0h6M0 20.5h1m2 0h2m1 0h6m2 0h1m2 0h2m5 0h2m1 0h3M0 21.5h3m2 0h1m1 0h2m1 0h2m2 0h1m1 0h1m1 0h2m2 0h2m1 0h3m2 0h1m1 0h1M0 22.5h1m1 0h1m2 0h2m1 0h1m1 0h1m1 0h1m2 0h1m1 0h2m1 0h2m3 0h1m2 0h1m2 0h1M0 23.5h1m1 0h4m1 0h1m1 0h2m2 0h1m1 0h2m1 0h1m2 0h4m2 0h1m1 0h2M0 24.5h1m1 0h1m1 0h5m6 0h1m1 0h2m5 0h5m2 0h2M8 25.5h1m1 0h1m1 0h2m2 0h9m3 0h1m1 0h3M0 26.5h7m2 0h5m1 0h3m5 0h2m1 0h1m1 0h1m1 0h2M0 27.5h1m5 0h1m1 0h1m1 0h1m2 0h3m2 0h4m1 0h2m3 0h5M0 28.5h1m1 0h3m1 0h1m1 0h2m3 0h1m2 0h2m1 0h1m2 0h1m1 0h6M0 29.5h1m1 0h3m1 0h1m1 0h1m1 0h2m1 0h2m1 0h6m2 0h2m2 0h5M0 30.5h1m1 0h3m1 0h1m1 0h1m2 0h1m2 0h2m1 0h1m3 0h1m4 0h2m2 0h1M0 31.5h1m5 0h1m2 0h1m3 0h1m1 0h1m2 0h6m4 0h3M0 32.5h7m1 0h2m1 0h1m5 0h1m5 0h5m1 0h1m1 0h1"/></svg></div>
+      <div class="qrlbl"><b>Scan for the tip sheet</b><span>No sign-up · no personal data</span></div>
+    </div>
   </div>
   <div class="source">Source: Team 3-B Pre-Fest Blueprint</div>
 </section>

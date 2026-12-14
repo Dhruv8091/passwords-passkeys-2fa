@@ -10,3 +10,6 @@ An animated, click-through web presentation by Team 3-B for the DL-DS Fest.
 - Works with standard presentation clickers.
 
 Everything is in a single `index.html` with no build step.
+
+## Tip sheet (QR card)
+The last slide shows a QR code that opens [`tips.html`](https://dhruv8091.github.io/passwords-passkeys-2fa/tips.html), a one-page phone-friendly tip sheet. It has no trackers, forms or external requests, so it collects no personal data. Print the QR from the last slide to make physical QR cards.
